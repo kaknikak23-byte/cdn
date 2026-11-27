@@ -1,0 +1,15 @@
+[
+  {
+    "number": 1,
+    "name": "Rage Global | PERM",
+    "color": "FF0000",
+    "status": 0,
+    "recommend": true,
+    "new": true,
+    "edgar": false,
+    "url": "188.127.241.74",
+    "port": 3975,
+    "online": 1,
+    "maxonline": 500
+  }
+]
